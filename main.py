@@ -3,12 +3,12 @@
 
 Writes one line answering whether all water is the same, and why —
 to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
-The gate allows 1 to 140 characters; this line is 86 characters.
+The gate allows 1 to 140 characters; this line is 97 characters.
 """
 
 import os
 
-ENTRY = "Semua air sama, kata orang yang belum pernah minum air sumur, air hujan, dan air mata."
+ENTRY = "Semua air sama, kata orang yang belum pernah minum air sumur, air hujan, dan air matanya sendiri."
 
 
 def main() -> None:
